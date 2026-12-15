@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vision Oli | Computer Engineering Student, UI/UX Designer &amp; Video Editor</title>
+<meta name="description" content="Portfolio of Vision Oli, a Computer Engineering student, UI/UX designer and video editor from Ghorahi, Dang, Nepal.">
+<meta name="theme-color" content="#4169e1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-blob blob-1" aria-hidden="true"></div>
+<div class="bg-blob blob-2" aria-hidden="true"></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<header class="navbar" id="navbar">
+  <a href="#home" class="logo">Vision<span>.</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="nav-menu" id="navMenu" aria-label="Primary">
+    <a href="#home" class="nav-link">Home</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#experience" class="nav-link">Experience</a>
+    <a href="#education" class="nav-link">Education</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#achievements" class="nav-link">Achievements</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-text reveal">
+      <p class="eyebrow"><i class="fa-solid fa-hand"></i> Hello, I'm</p>
+      <h1>Vision Oli</h1>
+      <h2 class="role">Computer Engineering Student <span class="sep">|</span> UI/UX Designer <span class="sep">|</span> Video Editor</h2>
+      <p class="hero-bio">I design visually appealing, user-friendly interfaces, edit videos, and turn creative concepts into meaningful digital experiences.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-layer-group"></i> View Projects</a>
+        <a href="#contact" class="btn btn-ghost"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+      </div>
+      <ul class="hero-meta">
+        <li><i class="fa-solid fa-location-dot"></i> Ghorahi, Dang, Nepal</li>
+        <li><i class="fa-solid fa-graduation-cap"></i> Rapti Engineering College</li>
+      </ul>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="photo-wrap">
+        <div class="ring" aria-hidden="true"></div>
+        <div class="ring ring-inner" aria-hidden="true"></div>
+        <div class="particles" id="particles" aria-hidden="true"></div>
+        <div class="photo-frame">
+          <img src="photo.png" alt="Portrait of Vision Oli" id="heroPhoto" width="400" height="400">
+          <div class="photo-fallback" id="photoFallback" aria-hidden="true">VO</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-head reveal">
+      <span class="kicker">01 — About</span>
+      <h2>About Me</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>I am Vision Oli, a Computer Engineering student with a strong interest in UI/UX design, creative development, and digital content creation. I enjoy designing visually appealing and user-friendly interfaces, editing videos, and exploring creative ideas.</p>
+        <p>I am passionate about learning new technologies, improving my design skills, and transforming creative concepts into meaningful digital experiences. I am continuously developing my technical and creative abilities to build a successful career in the technology and design industry.</p>
+        <div class="chips">
+          <span class="chip">Dancing</span>
+          <span class="chip">Travelling</span>
+          <span class="chip">UI/UX Designing</span>
+          <span class="chip">Video Editing</span>
+          <span class="chip">Exploring New Technologies</span>
+          <span class="chip">Creative Content Creation</span>
+        </div>
+      </div>
+      <div class="about-side">
+        <div class="stat-grid">
+          <div class="card stat tilt reveal"><i class="fa-solid fa-pen-ruler"></i><strong data-count="3">0</strong><span>Creative Disciplines</span></div>
+          <div class="card stat tilt reveal"><i class="fa-solid fa-language"></i><strong data-count="3">0</strong><span>Languages Spoken</span></div>
+          <div class="card stat tilt reveal"><i class="fa-solid fa-building-columns"></i><strong data-count="3">0</strong><span>Education Levels</span></div>
+          <div class="card stat tilt reveal"><i class="fa-solid fa-heart"></i><strong data-count="6">0</strong><span>Hobbies &amp; Interests</span></div>
+        </div>
+        <div class="card lang-card tilt reveal">
+          <h3><i class="fa-solid fa-globe"></i> Languages</h3>
+          <ul>
+            <li><span>Nepali</span><em>Native</em></li>
+            <li><span>English</span><em>Fluent</em></li>
+            <li><span>Hindi</span><em>Fluent</em></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="section-head reveal">
+      <span class="kicker">02 — Skills</span>
+      <h2>Skills &amp; Expertise</h2>
+    </div>
+    <div class="skills-grid">
+      <article class="card skill-card tilt reveal" tabindex="0">
+        <div class="icon-badge"><i class="fa-solid fa-pen-nib"></i></div>
+        <h3>UI/UX Design</h3>
+        <ul class="bars">
+          <li><div class="bar-label"><span>User Interface (UI) Design</span><b>85%</b></div><div class="bar"><i data-level="85"></i></div></li>
+          <li><div class="bar-label"><span>User Experience (UX) Design</span><b>80%</b></div><div class="bar"><i data-level="80"></i></div></li>
+          <li><div class="bar-label"><span>Figma</span><b>88%</b></div><div class="bar"><i data-level="88"></i></div></li>
+          <li><div class="bar-label"><span>Auto Layout</span><b>82%</b></div><div class="bar"><i data-level="82"></i></div></li>
+          <li><div class="bar-label"><span>Components &amp; Variants</span><b>78%</b></div><div class="bar"><i data-level="78"></i></div></li>
+          <li><div class="bar-label"><span>Website &amp; Mobile App Design</span><b>84%</b></div><div class="bar"><i data-level="84"></i></div></li>
+        </ul>
+      </article>
+      <article class="card skill-card tilt reveal" tabindex="0">
+        <div class="icon-badge"><i class="fa-solid fa-film"></i></div>
+        <h3>Video Editing</h3>
+        <ul class="bars">
+          <li><div class="bar-label"><span>Creative Video Editing</span><b>80%</b></div><div class="bar"><i data-level="80"></i></div></li>
+          <li><div class="bar-label"><span>Visual Storytelling</span><b>78%</b></div><div class="bar"><i data-level="78"></i></div></li>
+          <li><div class="bar-label"><span>Digital Content Creation</span><b>82%</b></div><div class="bar"><i data-level="82"></i></div></li>
+        </ul>
+      </article>
+      <article class="card skill-card tilt reveal" tabindex="0">
+        <div class="icon-badge"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+        <h3>Creative Skills</h3>
+        <ul class="bars">
+          <li><div class="bar-label"><span>Dancing</span><b>85%</b></div><div class="bar"><i data-level="85"></i></div></li>
+          <li><div class="bar-label"><span>Creative Thinking</span><b>90%</b></div><div class="bar"><i data-level="90"></i></div></li>
+          <li><div class="bar-label"><span>Visual Communication</span><b>84%</b></div><div class="bar"><i data-level="84"></i></div></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="section-head reveal">
+      <span class="kicker">03 — Experience</span>
+      <h2>Experience</h2>
+    </div>
+    <div class="timeline">
+      <article class="t-item reveal">
+        <span class="t-dot"><i class="fa-solid fa-pen-ruler"></i></span>
+        <button class="t-head" aria-expanded="true">
+          <span><strong>UI/UX Design</strong><em>Creative Practice</em></span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="t-body">
+          <ul>
+            <li>Practicing modern and user-friendly interface design.</li>
+            <li>Creating website and mobile application layouts using Figma.</li>
+            <li>Working with Auto Layout, Components, and Variants.</li>
+            <li>Exploring modern design principles and creative layouts.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="t-item reveal">
+        <span class="t-dot"><i class="fa-solid fa-clapperboard"></i></span>
+        <button class="t-head" aria-expanded="false">
+          <span><strong>Video Editing</strong><em>Creative Practice</em></span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="t-body">
+          <ul>
+            <li>Exploring video editing and content creation.</li>
+            <li>Developing visual storytelling skills.</li>
+            <li>Creating engaging digital content.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="t-item reveal">
+        <span class="t-dot"><i class="fa-solid fa-music"></i></span>
+        <button class="t-head" aria-expanded="false">
+          <span><strong>Dance &amp; Performance</strong><em>Passion</em></span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="t-body">
+          <ul>
+            <li>Passionate about dance and creative performances.</li>
+            <li>Exploring creativity through movement and expression.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="education">
+    <div class="section-head reveal">
+      <span class="kicker">04 — Education</span>
+      <h2>Educational Qualifications</h2>
+    </div>
+    <div class="edu-grid">
+      <article class="card edu-card tilt reveal">
+        <div class="icon-badge"><i class="fa-solid fa-microchip"></i></div>
+        <h3>Bachelor of Engineering (BE)</h3>
+        <p class="edu-sub">Computer Engineering</p>
+        <p><i class="fa-solid fa-school"></i> Rapti Engineering College</p>
+        <span class="pill pill-live">Currently Studying</span>
+      </article>
+      <article class="card edu-card tilt reveal">
+        <div class="icon-badge"><i class="fa-solid fa-book-open"></i></div>
+        <h3>Higher Secondary Education (+2)</h3>
+        <p class="edu-sub">Higher Secondary</p>
+        <p><i class="fa-solid fa-school"></i> Gurukul Academy</p>
+        <span class="pill">Grade: B+</span>
+      </article>
+      <article class="card edu-card tilt reveal">
+        <div class="icon-badge"><i class="fa-solid fa-pencil"></i></div>
+        <h3>Secondary Education Exam (SEE)</h3>
+        <p class="edu-sub">Secondary Education</p>
+        <p><i class="fa-solid fa-school"></i> Shree Pashupati Viddya Asharam, Ghorahi, Dang</p>
+        <span class="pill">Grade: A</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="section-head reveal">
+      <span class="kicker">05 — Projects</span>
+      <h2>Projects</h2>
+    </div>
+    <div class="filters reveal" role="group" aria-label="Filter projects">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="design">Design</button>
+      <button class="filter" data-filter="video">Video</button>
+      <button class="filter" data-filter="web">Web</button>
+    </div>
+    <div class="projects-grid">
+      <article class="card project-card tilt reveal" data-cat="design">
+        <div class="project-thumb"><i class="fa-solid fa-mobile-screen-button"></i></div>
+        <h3>Mobile App UI Concept</h3>
+        <p>A modern, user-friendly mobile app layout designed in Figma using Auto Layout, reusable components, and variants.</p>
+        <ul class="stack"><li>Figma</li><li>Auto Layout</li><li>Components</li></ul>
+        <div class="project-links">
+          <a href="https://github.com/visionoli148-coder" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="#contact" class="demo-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+        </div>
+      </article>
+      <article class="card project-card tilt reveal" data-cat="web">
+        <div class="project-thumb"><i class="fa-solid fa-display"></i></div>
+        <h3>Website Design System</h3>
+        <p>A responsive website layout with consistent typography, color tokens, and reusable interface components.</p>
+        <ul class="stack"><li>Figma</li><li>Variants</li><li>Responsive</li></ul>
+        <div class="project-links">
+          <a href="https://github.com/visionoli148-coder" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="#home" class="demo-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+        </div>
+      </article>
+      <article class="card project-card tilt reveal" data-cat="video">
+        <div class="project-thumb"><i class="fa-solid fa-video"></i></div>
+        <h3>Visual Storytelling Edits</h3>
+        <p>Short-form creative video edits focused on pacing, transitions, and storytelling for digital content.</p>
+        <ul class="stack"><li>Video Editing</li><li>Storytelling</li><li>Content</li></ul>
+        <div class="project-links">
+          <a href="https://github.com/visionoli148-coder" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="#contact" class="demo-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+        </div>
+      </article>
+      <article class="card project-card tilt reveal" data-cat="web">
+        <div class="project-thumb"><i class="fa-solid fa-id-card"></i></div>
+        <h3>Personal Portfolio Website</h3>
+        <p>This responsive portfolio built with semantic HTML5, modern CSS3, and vanilla JavaScript.</p>
+        <ul class="stack"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+        <div class="project-links">
+          <a href="https://github.com/visionoli148-coder" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="#home" class="demo-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="achievements">
+    <div class="section-head reveal">
+      <span class="kicker">06 — Achievements</span>
+      <h2>Achievements &amp; Milestones</h2>
+    </div>
+    <div class="ach-grid">
+      <article class="card ach-card tilt reveal">
+        <i class="fa-solid fa-trophy"></i>
+        <h3>SEE – Grade A</h3>
+        <p>Completed the Secondary Education Examination with an A grade.</p>
+      </article>
+      <article class="card ach-card tilt reveal">
+        <i class="fa-solid fa-medal"></i>
+        <h3>+2 – Grade B+</h3>
+        <p>Completed Higher Secondary Education at Gurukul Academy.</p>
+      </article>
+      <article class="card ach-card tilt reveal">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <h3>BE Computer Engineering</h3>
+        <p>Currently pursuing engineering studies at Rapti Engineering College.</p>
+      </article>
+      <article class="card ach-card tilt reveal">
+        <i class="fa-brands fa-figma"></i>
+        <h3>Figma Proficiency</h3>
+        <p>Building layouts with Auto Layout, Components, and Variants.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="section-head reveal">
+      <span class="kicker">07 — Contact</span>
+      <h2>Let's Connect!</h2>
+      <p class="section-sub">I am always interested in learning, collaborating, exploring new opportunities, and working on creative projects.</p>
+    </div>
+    <div class="flip-scene reveal">
+      <div class="flip-card" id="flipCard">
+        <div class="flip-face flip-front" id="flipFront">
+          <div class="icon-badge big"><i class="fa-solid fa-comments"></i></div>
+          <h3>Do you have any query?</h3>
+          <p>Choose an option to see how you can reach me.</p>
+          <div class="flip-actions">
+            <button class="btn btn-primary pulse" data-flip="back"><i class="fa-solid fa-check"></i> YES</button>
+            <button class="btn btn-ghost pulse" data-flip="back"><i class="fa-solid fa-xmark"></i> NO</button>
+          </div>
+        </div>
+        <div class="flip-face flip-back" id="flipBack">
+          <h3>Get in Touch</h3>
+          <ul class="contact-list">
+            <li><a href="tel:+9779761896401"><i class="fa-solid fa-phone"></i><span>+977 9761896401</span></a></li>
+            <li><a href="mailto:visionoli148@gmail.com"><i class="fa-solid fa-envelope"></i><span>visionoli148@gmail.com</span></a></li>
+            <li><div class="static-row"><i class="fa-solid fa-location-dot"></i><span>Ghorahi, Dang, Nepal</span></div></li>
+            <li><a href="https://github.com/visionoli148-coder" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i><span>GitHub</span></a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i><span>Instagram</span></a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i><span>Facebook</span></a></li>
+          </ul>
+          <button class="btn btn-ghost small" data-flip="front"><i class="fa-solid fa-rotate-left"></i> Flip Back</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year"></span> Vision Oli. Crafted with creativity in Ghorahi, Dang, Nepal.</p>
+  <div class="footer-links">
+    <a href="https://github.com/visionoli148-coder" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    <a href="mailto:visionoli148@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    <a href="tel:+9779761896401" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="script.js"></script>
+</body>
+</html>
